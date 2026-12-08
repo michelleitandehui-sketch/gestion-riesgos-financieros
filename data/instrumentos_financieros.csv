@@ -1,0 +1,7 @@
+instrumento_id,clave_pizarra,nombre_instrumento,categoria,moneda,nivel_riesgo_base
+1,CETES28,Certificados de la Tesorería 28 Días,RENTA_FIJA,MXN,1
+2,BONOSM10,Bono de Desarrollo del Gobierno Federal 10 Años,RENTA_FIJA,MXN,2
+3,NAFTRAC,iShares NAFTRAC IPC México ETF,FONDO_INDEXADO,MXN,3
+4,AMXL,América Móvil S.A.B. de C.V.,RENTA_VARIABLE,MXN,4
+5,USDMXN,Contrato Futuro Dólar Estadounidense,DIVISAS,USD,4
+6,NVDA,NVIDIA Corporation (SIC),RENTA_VARIABLE,USD,5

@@ -1,0 +1,5 @@
+alerta_id,evaluacion_id,fecha_alerta,tipo_alerta,accion_sugerida,estatus
+1,3,2026-11-12,LIMITE_VAR,Reducir exposición en NVDA en 25% y trasladar a CETES28,EN_REVISION
+2,4,2026-11-12,VOLATILIDAD_ALTA,Activar orden Stop-Loss al 5% debajo del precio actual,RESUELTA
+3,8,2026-11-15,CAIDA_MERCADO,Contratar cobertura cambiaria forward a 30 días,PENDIENTE
+4,10,2026-11-20,CONCENTRACION,Rebalanceo urgente: el VaR supera el 10% del capital total,PENDIENTE
