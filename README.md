@@ -80,7 +80,7 @@ CALL SP_EjecutarMitigacionAlerta(3, 150000.00);
 | Clientes conservadores | Menos de 0.70% de riesgo |
 | Alertas activas (pendientes o en revisión) | 3 de 4 |
 
-Los resultados completos de las 15 consultas están en [`verification/resultados.md`](verificacion/resultados.md).
+Los resultados completos de las 15 consultas están en [`verification/resultados.md`](verification/resultados.md).
 
 ## Diseño (resumen)
 
