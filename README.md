@@ -5,14 +5,14 @@ Base de datos en **MySQL 8.0** (`RISK_MANAGEMENT_DB`) para llevar el control de 
 > Autora: **Michelle Itandehui Fuentes Zavala** — UMSNH, 5.º semestre, Sección 1, Administración y manejo de Bases de Datos.
 > Este es el proyecto 1 de mi portafolio. Los otros dos son [seguros-vida-reservas-actuariales](https://github.com/michelleitandehui-sketch/seguros-vida-reservas-actuariales) y [pensiones-anualidades](https://github.com/michelleitandehui-sketch/pensiones-anualidades).
 
-Qué resuelve
+## Qué resuelve
 
 - **Control de inversiones:** cuánto dinero tiene cada cliente, en qué activos está invertido y si va ganando o perdiendo.
 - **Medición de riesgo:** VaR 95% y volatilidad por posición, para detectar a tiempo si un cliente corre demasiado peligro.
 - **Alertas automáticas:** cuando una evaluación sale ALTO o CRITICO, el sistema crea una alerta con una recomendación para proteger el capital.
 - **Orden y seguridad:** llaves primarias, llaves foráneas y reglas `CHECK` y `UNIQUE` evitan datos duplicados o erróneos.
 
-Estructura del repositorio
+## Estructura del repositorio
 
 ```text
 gestion-riesgos-financieros/
@@ -34,12 +34,12 @@ gestion-riesgos-financieros/
     └── resultados.md              # resultados esperados de las 15 consultas, ya verificados
 ```
 
-Requisitos
+## Requisitos
 
 - MySQL 8.0 (o MariaDB 10.6+) y un cliente MySQL (`mysql` en terminal, MySQL Workbench o similar).
 - No se necesita ninguna librería extra. Todas las rutas son relativas (`./sql/...`, `./data/...`).
 
-Cómo ejecutarlo, paso a paso
+## Cómo ejecutarlo, paso a paso
 
 ```bash
 1. Entrar a la carpeta del proyecto
@@ -60,7 +60,7 @@ mysql -u root -p RISK_MANAGEMENT_DB < sql/03_consultas.sql
 
 En MySQL Workbench es lo mismo: abrir cada archivo `.sql` en orden (01, 02, 04 y luego 03) y ejecutarlo.
 
-Para probar los procedimientos:
+## Para probar los procedimientos:
 
 ```sql
 USE RISK_MANAGEMENT_DB;
@@ -69,7 +69,7 @@ CALL SP_RegistrarEvaluacionConAlerta(1, '2026-11-22', 5000.00, 0.0200, 1.4500); 
 CALL SP_EjecutarMitigacionAlerta(3, 150000.00);
 ```
 
-Resultados principales (verificados)
+## Resultados principales (verificados)
 
 | Dato | Valor |
 |---|---|
@@ -82,7 +82,7 @@ Resultados principales (verificados)
 
 Los resultados completos de las 15 consultas están en [`verificacion/resultados.md`](verificacion/resultados.md).
 
-Diseño (resumen)
+## Diseño (resumen)
 
 5 tablas en 3FN, relaciones 1:N: un cliente tiene varias posiciones, cada posición varias evaluaciones y una evaluación riesgosa puede generar alertas. El documento teórico en [`docs/documento-teorico.md`](docs/documento-teorico.md) explica la normalización, el VaR 95%, los índices, las vistas y las transacciones con `COMMIT` y `ROLLBACK`.
 
